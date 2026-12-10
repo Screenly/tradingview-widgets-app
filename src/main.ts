@@ -2,6 +2,7 @@ import './css/style.css'
 
 import {
   getSettingWithDefault,
+  setupSentry,
   signalReady,
   setupErrorHandling,
 } from '@screenly/edge-apps'
@@ -17,6 +18,7 @@ import { createErrorReporter } from './error-screen'
 const READY_FALLBACK_TIMEOUT_MS = 5000
 
 document.addEventListener('DOMContentLoaded', async () => {
+  setupSentry('tradingview-widgets-app')
   setupErrorHandling()
 
   const displayErrors = getSettingWithDefault('display_errors', false)

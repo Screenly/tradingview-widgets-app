@@ -215,6 +215,16 @@ settings:
         help_text: Language code for the widget UI (e.g. en, fr, de, ja).
         type: string
       schema_version: 1
+  sentry_dsn:
+    type: secret
+    title: Sentry DSN
+    optional: true
+    is_global: true
+    help_text:
+      properties:
+        help_text: Enter your Sentry DSN to enable error tracking and monitoring.
+        type: string
+      schema_version: 1
   symbol:
     type: string
     default_value: NASDAQ:AAPL
